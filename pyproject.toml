@@ -1,0 +1,19 @@
+[tool.poetry]
+name = "player-performance-dashboard"
+version = "0.1.0"
+description = "A dashboard for visualizing player performance statistics and clustering players by playing style."
+authors = ["Your Name <youremail@example.com>"]
+license = "MIT"
+
+[tool.poetry.dependencies]
+python = "^3.8"
+pandas = "^1.3.0"
+plotly = "^5.0.0"
+seaborn = "^0.11.0"
+scikit-learn = "^0.24.0"
+requests = "^2.25.0"
+flask = "^3.0.0"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"
